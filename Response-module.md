@@ -1,5 +1,6 @@
 The response module is a rather complex feature, and it is strongly recommended you only configure it if you understand how it works.
 
+```json
 {
 	"responder"		:	{
 		"serversToRunIn"	:	["Server ID numbers to run this feature in go here"],
@@ -17,5 +18,6 @@ The response module is a rather complex feature, and it is strongly recommended 
 		]
 	}
 }
+```
 
 Note that the `timer` value is the minimum time between automated response messages in milliseconds.
