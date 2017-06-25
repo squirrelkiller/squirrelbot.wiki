@@ -1,12 +1,12 @@
 The basic functionality of the but can be set up with the following section of the `config.json`
 
-```js
+```json
 {
-	"token"		:	"", //Put your bot token here.
-	"description"	:	"", //Put a bot description here.
-	"owner"		:	"", //Put your name here so people know who owns this bot.
-	"prefix"	:	["!", ".", ","], //Add or remove any desired prefixes.
-	"ignoreBots"	:	false, //This can allow you to ignore other bots if desired.
+	"token"		:	"YOUR_BOT_TOKEN_HERE",
+	"description"	:	"PUT A CUSTOM DESCRIPTION HERE",
+	"owner"		:	"YOUR_NAME_HERE",
+	"prefix"	:	["!", ".", ","],
+	"ignoreBots"	:	false,
 }
 ```
 
